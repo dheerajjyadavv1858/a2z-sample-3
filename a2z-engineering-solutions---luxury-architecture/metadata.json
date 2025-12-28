@@ -1,0 +1,7 @@
+{
+  "name": "A2Z Engineering Solutions - Luxury Architecture",
+  "description": "A premium, ultra-luxury interior and architecture firm website featuring a cinematic design, smooth animations, and a sophisticated dark aesthetic for A2Z Engineering Solutions.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A2Z Engineering Solutions | Luxury Architecture & Interiors</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#2C3B4D', // Blue Fantastic
+                            flame: '#FFB162', // Burning Flame
+                            palladian: '#EEE9DF', // Palladian
+                            abyssal: '#1B2632', // Abyssal Anchorfish Blue
+                            oatmeal: '#C9C1B1', // Oatmeal
+                            truffle: '#A35139', // Truffle Trouble
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Syncopate', 'sans-serif'],
+                    },
+                    letterSpacing: {
+                        'architectural': '0.25em',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #2C3B4D;
+            color: #EEE9DF;
+        }
+        .text-glow-hover:hover {
+            text-shadow: 0 0 10px rgba(255, 177, 98, 0.4);
+        }
+        .btn-glow:hover {
+            box-shadow: 0 0 20px rgba(255, 177, 98, 0.5);
+        }
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1B2632;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #FFB162;
+            border-radius: 4px;
+        }
+        .parallax-bg {
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        @keyframes underline-grow {
+            from { width: 0; }
+            to { width: 100%; }
+        }
+        @keyframes pulse-soft {
+            0%, 100% { transform: scale(1); box-shadow: 0 0 0px rgba(255, 177, 98, 0); }
+            50% { transform: scale(1.02); box-shadow: 0 0 15px rgba(255, 177, 98, 0.3); }
+        }
+        .animate-underline {
+            animation: underline-grow 1.5s ease-out forwards;
+        }
+        .animate-pulse-soft {
+            animation: pulse-soft 3s infinite ease-in-out;
+        }
+        .service-card-gradient:hover {
+            background: linear-gradient(135deg, #2C3B4D 0%, #A35139 100%);
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="antialiased overflow-x-hidden">
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
